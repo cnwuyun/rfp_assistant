@@ -1,0 +1,4 @@
+2025-08-18 20:03:28 In the item master management, define primary and secondary units and calculate using automatic conversion logic.  
+Can quantities be managed in three units?
+2025-08-18 20:03:51 In the item master management, define primary and secondary units and calculate using automatic conversion logic.  
+Can quantities be managed in three units?

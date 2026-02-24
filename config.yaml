@@ -1,0 +1,4 @@
+embedding_threshold: 0.9
+embedding_top_k: 15
+rerank_threshold: '0.3'
+rerank_top_k: '5'

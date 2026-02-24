@@ -1,0 +1,15 @@
+langchain_core
+langchain
+langchain_openai
+langchain-deepseek
+langchain_community
+langchain-mcp-adapters
+langchain_tavily
+langsmith
+langgraph
+pandas
+gradio
+python-dotenv
+chromadb
+dashscope
+openpyxl
